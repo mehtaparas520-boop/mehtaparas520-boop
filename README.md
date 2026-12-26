@@ -29,7 +29,7 @@
 ## 📊 GitHub Stats
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mehtaparas520-boop&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mehtaparas520-boop&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mehtaparas520-boop&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 </div>
