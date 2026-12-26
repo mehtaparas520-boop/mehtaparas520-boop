@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Paras Mehta 👋
 
-<!--
-**mehtaparas520-boop/mehtaparas520-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Medical Billing AR Specialist by profession, video editor and content creator by passion. I build faceless story channels, short-form video pipelines, and AI automation tools.
 
-Here are some ideas to get you started:
+## What I do
+- 🎬 Short-form video editing & faceless content production (YouTube Shorts / Facebook Reels)
+- 🤖 AI automation — agents, voice-controlled PC tools, content pipelines
+- 🏥 Medical billing & Accounts Receivable (AR follow-up, denial management)
+- 🎨 Motion graphics & thumbnail design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech & Tools
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat&logo=capcut&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## Connect with me
+- 📸 Instagram: [@kibo._no._hikari](https://instagram.com/kibo._no._hikari)
+- 🐦 X: [@parasmehtauv](https://x.com/parasmehtauv)
+- 📧 Email: mehtaparas520@gmail.com
